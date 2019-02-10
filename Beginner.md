@@ -19,8 +19,6 @@ Learn C# by stepping through the basics with Bob: get the tools, see how to writ
 
 ### [C# Notes for Professionals](https://books.goalkicker.com/CSharpBook/)
 
-The C# Notes for Professionals book is compiled from Stack Overflow Documentation, the content is written by the beautiful people at Stack Overflow.
-
 ### [Introduction to C#](https://www.edx.org/course/introduction-to-c-sharp-3)
 This course is the first part of a three-part series designed to teach core C# language fundamentals.  In the second course of the series, you will learn object-oriented programming concepts and the third course offers instruction on data structures and algorithms with C#.
 
