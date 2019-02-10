@@ -9,7 +9,6 @@
 ## [Lesson 4: Abstract class](https://youtu.be/3DGzNsEVgbw)
 ## [Lesson 5: Generics](https://youtu.be/GuzFsA3QeOk)
 ## [Lesson 6: Events](https://youtu.be/YdGa-1fMalI)
-## [Lesson 7: Class and Object](https://youtu.be/xyD9SFAzyiI)
 ## [Bonus Lesson 1: Encapsulation is Abstraction](https://youtu.be/vtBN6IrrwIM)
 ## [Bonus Lesson 2: Polymorphism](https://youtu.be/4CJujl95o1M)
 # Clean Code
