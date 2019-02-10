@@ -17,7 +17,6 @@ This section provides detailed information on key C# language features and featu
 
 Learn C# by stepping through the basics with Bob: get the tools, see how to write code, debug features, explore customizations, and much more! Search for and focus on the information you need, in this C# for beginners course, which has topics separated out into individual videos. Get to know the grammar, create and use methods, manipulate strings, and see how to handle events. Plus, get a look at next steps as you learn to develop Windows and web applications.
 
-### [C# Notes for Professionals](https://books.goalkicker.com/CSharpBook/)
 
 ### [Introduction to C#](https://www.edx.org/course/introduction-to-c-sharp-3)
 This course is the first part of a three-part series designed to teach core C# language fundamentals.  In the second course of the series, you will learn object-oriented programming concepts and the third course offers instruction on data structures and algorithms with C#.
